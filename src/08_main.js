@@ -79,6 +79,7 @@ function frame(now) {
         W.shake = Math.max(0, W.shake - dt);
         islandMeshes.forEach((m, i) => { const isl = WORLD.islands[i]; if (m.userData.glow) m.userData.glow.material.color.set(isl.used ? 0x555555 : 0x7dffb2); });
         if (harborMesh) harborMesh.userData.beam.rotation.y += dt * 0.8;
+        updateCrests();
         W.warships.forEach((w) => { w.mesh.position.set(w.x, waveH(w.x, w.z) * 0.6, w.z); w.mesh.rotation.y = w.h; w.mesh.userData.cone.rotation.y = (w.coneA || 0) - w.h; w.mesh.userData.coneMesh.material.opacity = w.alert > 0 ? 0.3 : 0.16; });
       }
       placeShipModel(dt);

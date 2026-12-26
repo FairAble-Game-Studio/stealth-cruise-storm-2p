@@ -366,8 +366,8 @@ function buildCruise(def) {
   for (const s of [-0.5, 0.5]) { const b = cyl(0.18, 0.18, 4.2, M(0x263238), s, 0.7, 2.4, head); b.rotation.x = Math.PI / 2 - 0.35; }
   box(0.8, 0.8, 2.6, M(0xcfd8dc), 1.7, 0.6, 0, head);
   g.userData.turret = tur; g.userData.turretHead = head; g.userData.topY = y;
-  const wake = new THREE.Mesh(new THREE.PlaneGeometry(W * 1.3, L * 0.9), new THREE.MeshBasicMaterial({ color: 0xffffff, transparent: true, opacity: 0.35, depthWrite: false }));
-  wake.rotation.x = -Math.PI / 2; wake.position.set(0, 0.4, -L * 0.75); g.add(wake);
+  const wake = new THREE.Mesh(new THREE.PlaneGeometry(W * 1.3, L * 0.9), new THREE.MeshBasicMaterial({ color: 0xffffff, transparent: true, opacity: 0.16, depthWrite: false }));
+  wake.rotation.x = -Math.PI / 2; wake.position.set(0, 0.4, -L * 0.75); wake.scale.set(0.7, 0.8, 1); g.add(wake);
   const mats = [];
   g.traverse((o) => { if (o.isMesh && o.material && o !== wake) { o.material = o.material.clone(); mats.push(o.material); } });
   g.userData.mats = mats;
@@ -408,6 +408,7 @@ function buildWarship() {
   const cone = new THREE.Mesh(cg, new THREE.MeshBasicMaterial({ color: 0xff2a2a, transparent: true, opacity: 0.17, side: THREE.DoubleSide, depthWrite: false, blending: THREE.AdditiveBlending }));
   cone.position.y = 3; cone.scale.y = 0.07; coneG.add(cone);
   g.userData.cone = coneG; g.userData.coneMesh = cone;
+  g.scale.setScalar(1.5);
   return g;
 }
 
@@ -520,6 +521,51 @@ function applySeaLook() {
   hemi.color.set(sea.amb); sun.color.set(sea.sun); sun.intensity = 0.6 + sea.light; hemi.intensity = 0.6 + sea.light * 0.8;
   pMat.color.set(sea.snow ? 0xffffff : 0xbcd4ee); pMat.size = sea.snow ? 1.8 : 0.9; pMat.opacity = sea.snow ? 0.85 : 0.55;
   precip.visible = sea.rain > 0 || sea.snow;
+}
+
+// ---------- visible giant rogue-wave crests (curling wall of water + foam lip) ----------
+const crestGeo = (() => {
+  const g = new THREE.PlaneGeometry(1, 1, 40, 6); // x along crest, y up the face
+  return g;
+})();
+function buildCrest() {
+  const grp = new THREE.Group();
+  const face = new THREE.Mesh(crestGeo.clone(), new THREE.MeshBasicMaterial({ color: 0x2f6f8f, transparent: true, opacity: 0.82, side: THREE.DoubleSide, depthWrite: false }));
+  const foam = new THREE.Mesh(new THREE.PlaneGeometry(1, 1, 40, 1), new THREE.MeshBasicMaterial({ color: 0xf4fbff, transparent: true, opacity: 0.9, side: THREE.DoubleSide, depthWrite: false }));
+  face.geometry.userData.uv0 = Float32Array.from(face.geometry.attributes.position.array); foam.geometry.userData.uv0 = Float32Array.from(foam.geometry.attributes.position.array);
+  grp.add(face); grp.add(foam); grp.userData.face = face; grp.userData.foam = foam;
+  grp.visible = false; scene.add(grp); return grp;
+}
+const crestMeshes = [];
+function updateCrests() {
+  while (crestMeshes.length < MAXR) crestMeshes.push(buildCrest());
+  const sea = SEAS[S.sea];
+  for (let i = 0; i < MAXR; i++) {
+    const r = ROGUES[i], m = crestMeshes[i];
+    if (!r || !r.active) { m.visible = false; continue; }
+    m.visible = true;
+    const H = r.h * 1.35 * r.str, LEN = 520;
+    m.position.set(r.x, 0, r.z);
+    m.rotation.y = Math.atan2(r.dx, r.dz);
+    const pos = m.userData.face.geometry.attributes.position, o0 = m.userData.face.geometry.userData.uv0;
+    for (let k = 0; k < pos.count; k++) {
+      const u = o0[k * 3], v = o0[k * 3 + 1] + 0.5; // v 0..1 bottom->top
+      const taper = Math.pow(Math.max(0, 1 - Math.pow(Math.abs(u) * 2, 3)), 0.5);
+      const curl = Math.sin(v * Math.PI * 0.5);
+      pos.setXYZ(k, u * LEN, v * H * taper + swellH(r.x, r.z, oceanU.uTime.value) * 0.5, -curl * H * 0.35 * taper + v * 2);
+    }
+    pos.needsUpdate = true;
+    m.userData.face.material.color.set(sea.shallow).lerp(new THREE.Color(0xffffff), 0.15);
+    m.userData.face.material.opacity = 0.85 * r.str;
+    const fp = m.userData.foam.geometry.attributes.position, f0 = m.userData.foam.geometry.userData.uv0;
+    for (let k = 0; k < fp.count; k++) {
+      const u = f0[k * 3], v = f0[k * 3 + 1] + 0.5;
+      const taper = Math.pow(Math.max(0, 1 - Math.pow(Math.abs(u) * 2, 3)), 0.5);
+      fp.setXYZ(k, u * LEN, (0.82 + v * 0.22) * H * taper + swellH(r.x, r.z, oceanU.uTime.value) * 0.5, -H * 0.35 * taper - v * 3 + 2);
+    }
+    fp.needsUpdate = true;
+    m.userData.foam.material.opacity = 0.92 * r.str;
+  }
 }
 
 // ===================== AUDIO (Web Audio, fully local) =====================
@@ -1029,6 +1075,7 @@ function simStep(dt) {
     for (let k = 0; k < 2; k++) { const p = m.userData['sv' + k]; if (p) { p.visible = !isl.used; p.userData.arm.rotation.z = -0.5 + Math.sin(W.time * 6 + k) * 0.5; } }
   });
   if (harborMesh) harborMesh.userData.beam.rotation.y += dt * 0.8;
+  updateCrests();
 }
 
 function stars() {
@@ -1650,6 +1697,7 @@ function frame(now) {
         W.shake = Math.max(0, W.shake - dt);
         islandMeshes.forEach((m, i) => { const isl = WORLD.islands[i]; if (m.userData.glow) m.userData.glow.material.color.set(isl.used ? 0x555555 : 0x7dffb2); });
         if (harborMesh) harborMesh.userData.beam.rotation.y += dt * 0.8;
+        updateCrests();
         W.warships.forEach((w) => { w.mesh.position.set(w.x, waveH(w.x, w.z) * 0.6, w.z); w.mesh.rotation.y = w.h; w.mesh.userData.cone.rotation.y = (w.coneA || 0) - w.h; w.mesh.userData.coneMesh.material.opacity = w.alert > 0 ? 0.3 : 0.16; });
       }
       placeShipModel(dt);

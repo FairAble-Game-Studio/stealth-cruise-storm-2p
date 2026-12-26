@@ -171,6 +171,7 @@ function simStep(dt) {
     for (let k = 0; k < 2; k++) { const p = m.userData['sv' + k]; if (p) { p.visible = !isl.used; p.userData.arm.rotation.z = -0.5 + Math.sin(W.time * 6 + k) * 0.5; } }
   });
   if (harborMesh) harborMesh.userData.beam.rotation.y += dt * 0.8;
+  updateCrests();
 }
 
 function stars() {

@@ -1,67 +1,67 @@
-127.0.0.1 - - [26/Dec/2026 12:13:16] "GET / HTTP/1.1" 200 -
-127.0.0.1 - - [26/Dec/2026 12:13:17] "GET /sw.js HTTP/1.1" 200 -
-127.0.0.1 - - [26/Dec/2026 12:13:17] "GET /index.html HTTP/1.1" 200 -
-127.0.0.1 - - [26/Dec/2026 12:13:17] "GET /manifest.json HTTP/1.1" 200 -
-127.0.0.1 - - [26/Dec/2026 12:13:17] "GET /icon-192.png HTTP/1.1" 200 -
-127.0.0.1 - - [26/Dec/2026 12:13:17] "GET /icon-512.png HTTP/1.1" 200 -
+127.0.0.1 - - [26/Dec/2026 12:28:48] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [26/Dec/2026 12:28:49] "GET /sw.js HTTP/1.1" 200 -
+127.0.0.1 - - [26/Dec/2026 12:28:49] "GET /index.html HTTP/1.1" 200 -
+127.0.0.1 - - [26/Dec/2026 12:28:49] "GET /manifest.json HTTP/1.1" 200 -
+127.0.0.1 - - [26/Dec/2026 12:28:49] "GET /icon-192.png HTTP/1.1" 200 -
+127.0.0.1 - - [26/Dec/2026 12:28:49] "GET /icon-512.png HTTP/1.1" 200 -
 PASS menu 375x667 #bMake fully visible without scrolling  {'x': 14, 'y': 618, 'width': 170.5, 'height': 36}
 PASS menu 375x667 #bJoin fully visible without scrolling  {'x': 190.5, 'y': 618, 'width': 170.5, 'height': 36}
-127.0.0.1 - - [26/Dec/2026 12:13:19] "GET / HTTP/1.1" 200 -
-127.0.0.1 - - [26/Dec/2026 12:13:19] "GET /sw.js HTTP/1.1" 200 -
-127.0.0.1 - - [26/Dec/2026 12:13:19] "GET /index.html HTTP/1.1" 200 -
-127.0.0.1 - - [26/Dec/2026 12:13:19] "GET /manifest.json HTTP/1.1" 200 -
-127.0.0.1 - - [26/Dec/2026 12:13:19] "GET /icon-192.png HTTP/1.1" 200 -
-127.0.0.1 - - [26/Dec/2026 12:13:19] "GET /icon-512.png HTTP/1.1" 200 -
+127.0.0.1 - - [26/Dec/2026 12:28:51] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [26/Dec/2026 12:28:51] "GET /sw.js HTTP/1.1" 200 -
+127.0.0.1 - - [26/Dec/2026 12:28:51] "GET /index.html HTTP/1.1" 200 -
+127.0.0.1 - - [26/Dec/2026 12:28:51] "GET /manifest.json HTTP/1.1" 200 -
+127.0.0.1 - - [26/Dec/2026 12:28:51] "GET /icon-192.png HTTP/1.1" 200 -
+127.0.0.1 - - [26/Dec/2026 12:28:51] "GET /icon-512.png HTTP/1.1" 200 -
 PASS menu 390x844 #bMake fully visible without scrolling  {'x': 14, 'y': 795, 'width': 178, 'height': 36}
 PASS menu 390x844 #bJoin fully visible without scrolling  {'x': 198, 'y': 795, 'width': 178, 'height': 36}
-127.0.0.1 - - [26/Dec/2026 12:13:22] "GET / HTTP/1.1" 200 -
-127.0.0.1 - - [26/Dec/2026 12:13:22] "GET /sw.js HTTP/1.1" 200 -
-127.0.0.1 - - [26/Dec/2026 12:13:22] "GET /index.html HTTP/1.1" 200 -
-127.0.0.1 - - [26/Dec/2026 12:13:22] "GET /manifest.json HTTP/1.1" 200 -
-127.0.0.1 - - [26/Dec/2026 12:13:22] "GET /icon-192.png HTTP/1.1" 200 -
-127.0.0.1 - - [26/Dec/2026 12:13:22] "GET /icon-512.png HTTP/1.1" 200 -
+127.0.0.1 - - [26/Dec/2026 12:28:53] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [26/Dec/2026 12:28:54] "GET /sw.js HTTP/1.1" 200 -
+127.0.0.1 - - [26/Dec/2026 12:28:54] "GET /index.html HTTP/1.1" 200 -
+127.0.0.1 - - [26/Dec/2026 12:28:54] "GET /manifest.json HTTP/1.1" 200 -
+127.0.0.1 - - [26/Dec/2026 12:28:54] "GET /icon-192.png HTTP/1.1" 200 -
+127.0.0.1 - - [26/Dec/2026 12:28:54] "GET /icon-512.png HTTP/1.1" 200 -
 PASS menu 667x375 #bMake fully visible without scrolling  {'x': 336.5, 'y': 335, 'width': 155.75, 'height': 32}
 PASS menu 667x375 #bJoin fully visible without scrolling  {'x': 498.25, 'y': 335, 'width': 155.75, 'height': 32}
-127.0.0.1 - - [26/Dec/2026 12:13:24] "GET / HTTP/1.1" 200 -
-127.0.0.1 - - [26/Dec/2026 12:13:24] "GET /sw.js HTTP/1.1" 200 -
-127.0.0.1 - - [26/Dec/2026 12:13:24] "GET /index.html HTTP/1.1" 200 -
-127.0.0.1 - - [26/Dec/2026 12:13:24] "GET /manifest.json HTTP/1.1" 200 -
-127.0.0.1 - - [26/Dec/2026 12:13:24] "GET /icon-192.png HTTP/1.1" 200 -
-127.0.0.1 - - [26/Dec/2026 12:13:24] "GET /icon-512.png HTTP/1.1" 200 -
+127.0.0.1 - - [26/Dec/2026 12:28:56] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [26/Dec/2026 12:28:56] "GET /sw.js HTTP/1.1" 200 -
+127.0.0.1 - - [26/Dec/2026 12:28:56] "GET /index.html HTTP/1.1" 200 -
+127.0.0.1 - - [26/Dec/2026 12:28:56] "GET /manifest.json HTTP/1.1" 200 -
+127.0.0.1 - - [26/Dec/2026 12:28:56] "GET /icon-192.png HTTP/1.1" 200 -
+127.0.0.1 - - [26/Dec/2026 12:28:56] "GET /icon-512.png HTTP/1.1" 200 -
 PASS menu 844x390 #bMake fully visible without scrolling  {'x': 425, 'y': 350, 'width': 200, 'height': 32}
 PASS menu 844x390 #bJoin fully visible without scrolling  {'x': 631, 'y': 350, 'width': 200, 'height': 32}
-127.0.0.1 - - [26/Dec/2026 12:13:26] "GET / HTTP/1.1" 200 -
-127.0.0.1 - - [26/Dec/2026 12:13:26] "GET /sw.js HTTP/1.1" 200 -
-127.0.0.1 - - [26/Dec/2026 12:13:26] "GET /index.html HTTP/1.1" 200 -
-127.0.0.1 - - [26/Dec/2026 12:13:26] "GET /manifest.json HTTP/1.1" 200 -
-127.0.0.1 - - [26/Dec/2026 12:13:26] "GET /icon-192.png HTTP/1.1" 200 -
-127.0.0.1 - - [26/Dec/2026 12:13:26] "GET /icon-512.png HTTP/1.1" 200 -
+127.0.0.1 - - [26/Dec/2026 12:28:58] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [26/Dec/2026 12:28:58] "GET /sw.js HTTP/1.1" 200 -
+127.0.0.1 - - [26/Dec/2026 12:28:58] "GET /index.html HTTP/1.1" 200 -
+127.0.0.1 - - [26/Dec/2026 12:28:58] "GET /manifest.json HTTP/1.1" 200 -
+127.0.0.1 - - [26/Dec/2026 12:28:58] "GET /icon-192.png HTTP/1.1" 200 -
+127.0.0.1 - - [26/Dec/2026 12:28:58] "GET /icon-512.png HTTP/1.1" 200 -
 PASS tutorial button present
 PASS 1P started
 PASS 6 cruise ships & 4 storm seas defined
 PASS 6 deserted islands + warships in world
-PASS throttle moves ship forward  (-1048, -1030, 16.7)
+PASS throttle moves ship forward  (-1048, -1033, 15.5)
 PASS steering turns ship  (0, 0.44)
 PASS storm sea animating (time advancing)
-PASS rogue wave moves  [-171.0635048112964, '🌊 คลื่นยักษ์มาทางซ้าย! หันหัวเรือไปทางซ้าย']
+PASS rogue wave moves  [-174.19956547071172, '🌊 คลื่นยักษ์มาทางซ้าย! หันหัวเรือไปทางซ้าย']
 PASS rogue wave side warning shown  🌊 คลื่นยักษ์มาทางซ้าย! หันหัวเรือไปทางซ้าย
 PASS turning bow into rogue wave reduces hull damage  {'bow-into': 2.7, 'broadside': 9}
-PASS uncloaked ship inside radar cone gets detected  [0.88506, False, True]
-PASS 👻 cloak button cloaks ship (translucent)  [True, 0.6449587199999989, 98.36690000000003]
-PASS cloaked ship evades warship radar (detection drops)  [0, False, 89.38310000000017]
-PASS stealth battery drains while cloaked  (98.4, 89.4)
+PASS uncloaked ship inside radar cone gets detected  [1, True, True]
+PASS 👻 cloak button cloaks ship (translucent)  [True, 0.8997984129843203, 96.38310000000006]
+PASS cloaked ship evades warship radar (detection drops)  [0, False, 85.88310000000023]
+PASS stealth battery drains while cloaked  (96.4, 85.9)
 PASS uncloak + battery recharges
 PASS 🔫 AA turret fires and shoots down enemy helicopter  {'kills': 1, 'alive': 0}
 PASS docking button appears near deserted island  (2, True)
-PASS 📦 island supplies refill food/fuel/hull/stealth + rescue survivors  ([29.944000000000006, 29.958, 50, 11.120000000000001, 113], [74.88800000000003, 74.916, 80, 100, 123])
+PASS 📦 island supplies refill food/fuel/hull/stealth + rescue survivors  ([29.944000000000006, 29.958, 50, 11.120000000000001, 112], [74.88001600000004, 74.910012, 80, 100, 122])
 PASS reaching Safe Harbor triggers victory  [True, True]
 PASS victory screen shown
-127.0.0.1 - - [26/Dec/2026 12:13:55] "GET / HTTP/1.1" 200 -
-127.0.0.1 - - [26/Dec/2026 12:13:55] "GET /sw.js HTTP/1.1" 200 -
-127.0.0.1 - - [26/Dec/2026 12:13:55] "GET /index.html HTTP/1.1" 200 -
-127.0.0.1 - - [26/Dec/2026 12:13:55] "GET /manifest.json HTTP/1.1" 200 -
-127.0.0.1 - - [26/Dec/2026 12:13:55] "GET /icon-192.png HTTP/1.1" 200 -
-127.0.0.1 - - [26/Dec/2026 12:13:55] "GET /icon-512.png HTTP/1.1" 200 -
+127.0.0.1 - - [26/Dec/2026 12:29:28] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [26/Dec/2026 12:29:28] "GET /sw.js HTTP/1.1" 200 -
+127.0.0.1 - - [26/Dec/2026 12:29:28] "GET /index.html HTTP/1.1" 200 -
+127.0.0.1 - - [26/Dec/2026 12:29:28] "GET /manifest.json HTTP/1.1" 200 -
+127.0.0.1 - - [26/Dec/2026 12:29:28] "GET /icon-192.png HTTP/1.1" 200 -
+127.0.0.1 - - [26/Dec/2026 12:29:28] "GET /icon-512.png HTTP/1.1" 200 -
 PASS 2P split-screen: P1 Captain, P2 AA Gunner, shared ship  ['captain', 'gunner', 2]
 PASS P1 Captain throttle drives the shared ship
 PASS P1 Captain toggles stealth cloak
@@ -72,36 +72,36 @@ PASS after swap P2 pane shows captain throttle
 PASS swap back restores roles
 PASS 🔄 flip P2 screen rotates P2 pane  rotate(180deg)
 PASS flip P2 again restores
-127.0.0.1 - - [26/Dec/2026 12:14:09] "GET / HTTP/1.1" 200 -
-127.0.0.1 - - [26/Dec/2026 12:14:09] "GET /sw.js HTTP/1.1" 200 -
-127.0.0.1 - - [26/Dec/2026 12:14:09] "GET /index.html HTTP/1.1" 200 -
-127.0.0.1 - - [26/Dec/2026 12:14:09] "GET /manifest.json HTTP/1.1" 200 -
-127.0.0.1 - - [26/Dec/2026 12:14:09] "GET /icon-192.png HTTP/1.1" 200 -
-127.0.0.1 - - [26/Dec/2026 12:14:09] "GET /icon-512.png HTTP/1.1" 200 -
-127.0.0.1 - - [26/Dec/2026 12:14:10] "GET / HTTP/1.1" 200 -
-127.0.0.1 - - [26/Dec/2026 12:14:12] "GET /sw.js HTTP/1.1" 200 -
-127.0.0.1 - - [26/Dec/2026 12:14:12] "GET /index.html HTTP/1.1" 200 -
-127.0.0.1 - - [26/Dec/2026 12:14:12] "GET /manifest.json HTTP/1.1" 200 -
-127.0.0.1 - - [26/Dec/2026 12:14:12] "GET /icon-192.png HTTP/1.1" 200 -
-127.0.0.1 - - [26/Dec/2026 12:14:12] "GET /icon-512.png HTTP/1.1" 200 -
-PASS online: room created with 4-char code  J8YS
+127.0.0.1 - - [26/Dec/2026 12:29:42] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [26/Dec/2026 12:29:42] "GET /sw.js HTTP/1.1" 200 -
+127.0.0.1 - - [26/Dec/2026 12:29:42] "GET /index.html HTTP/1.1" 200 -
+127.0.0.1 - - [26/Dec/2026 12:29:42] "GET /manifest.json HTTP/1.1" 200 -
+127.0.0.1 - - [26/Dec/2026 12:29:42] "GET /icon-192.png HTTP/1.1" 200 -
+127.0.0.1 - - [26/Dec/2026 12:29:42] "GET /icon-512.png HTTP/1.1" 200 -
+127.0.0.1 - - [26/Dec/2026 12:29:42] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [26/Dec/2026 12:29:44] "GET /sw.js HTTP/1.1" 200 -
+127.0.0.1 - - [26/Dec/2026 12:29:44] "GET /index.html HTTP/1.1" 200 -
+127.0.0.1 - - [26/Dec/2026 12:29:44] "GET /manifest.json HTTP/1.1" 200 -
+127.0.0.1 - - [26/Dec/2026 12:29:44] "GET /icon-192.png HTTP/1.1" 200 -
+127.0.0.1 - - [26/Dec/2026 12:29:44] "GET /icon-512.png HTTP/1.1" 200 -
+PASS online: room created with 4-char code  58W8
 PASS online: friend joined by code (roster shows 2)  🔵 P1 · 🧑‍✈️ กัปตัน | 🔴 P2 · 🎯 พลปืนต่อต้านอากาศ (คุณ)
 PASS online: both start, host=Captain, guest=AA Gunner  [['play', 'online', 'captain'], ['play', 'online', 'gunner', 1]]
-PASS online: shared ship driven by host captain syncs to guest  (-1048, -1034, -1036)
+PASS online: shared ship driven by host captain syncs to guest  (-1048, -1033, -1035)
 PASS online: cloak syncs to guest
 PASS online: guest gunner fire reaches host simulation  1
 PASS online: guest 🔁 swap roles syncs (guest becomes Captain)  [1, 'captain']
 PASS offline file:// play works
-127.0.0.1 - - [26/Dec/2026 12:14:42] "GET / HTTP/1.1" 200 -
-127.0.0.1 - - [26/Dec/2026 12:14:42] "GET /sw.js HTTP/1.1" 200 -
-127.0.0.1 - - [26/Dec/2026 12:14:42] "GET /index.html HTTP/1.1" 200 -
-127.0.0.1 - - [26/Dec/2026 12:14:42] "GET /manifest.json HTTP/1.1" 200 -
-127.0.0.1 - - [26/Dec/2026 12:14:42] "GET /icon-192.png HTTP/1.1" 200 -
-127.0.0.1 - - [26/Dec/2026 12:14:42] "GET /icon-512.png HTTP/1.1" 200 -
+127.0.0.1 - - [26/Dec/2026 12:30:14] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [26/Dec/2026 12:30:14] "GET /sw.js HTTP/1.1" 200 -
+127.0.0.1 - - [26/Dec/2026 12:30:14] "GET /index.html HTTP/1.1" 200 -
+127.0.0.1 - - [26/Dec/2026 12:30:14] "GET /manifest.json HTTP/1.1" 200 -
+127.0.0.1 - - [26/Dec/2026 12:30:14] "GET /icon-192.png HTTP/1.1" 200 -
+127.0.0.1 - - [26/Dec/2026 12:30:14] "GET /icon-512.png HTTP/1.1" 200 -
 PASS service worker registered & active
-127.0.0.1 - - [26/Dec/2026 12:14:44] "GET / HTTP/1.1" 304 -
-127.0.0.1 - - [26/Dec/2026 12:14:47] "GET /sw.js HTTP/1.1" 304 -
-127.0.0.1 - - [26/Dec/2026 12:14:49] "GET /sw.js HTTP/1.1" 304 -
+127.0.0.1 - - [26/Dec/2026 12:30:16] "GET / HTTP/1.1" 304 -
+127.0.0.1 - - [26/Dec/2026 12:30:19] "GET /sw.js HTTP/1.1" 304 -
+127.0.0.1 - - [26/Dec/2026 12:30:21] "GET /sw.js HTTP/1.1" 304 -
 PASS offline reload served from SW cache and playable
 PASS 0 console/page errors  []
 PASS 0 external requests (except online Supabase realtime)  []
